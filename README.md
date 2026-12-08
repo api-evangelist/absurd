@@ -76,11 +76,12 @@ Everything profiled for Absurd is published on APIs.io rather than in this repos
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### Security (1)
+#### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
 - [Absurd Domain Security](https://apis.io/security/absurd/absurd-domain-security/)
+- [Absurd Vulnerability Disclosure](https://apis.io/security/absurd/absurd-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
 
@@ -99,10 +100,14 @@ Published request limits.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://absurd.com/)
+- [Pricing](https://absurd.com/pricing)
+- [Support](https://absurd.com/support)
+- [Terms of service](https://absurd.com/terms)
+- [Privacy policy](https://absurd.com/privacy)
 
 ## API Evangelist rating
 
-**Kin Score 2.9** — minimal · rubric 0.28.1 · scored 2026-11-21
+**Kin Score 2.9** — minimal · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
@@ -142,6 +147,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Onboarding Descriptor | — |
 | Dns Aid Index | na |
 | Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 0.0** — AI & Biometrics
 
